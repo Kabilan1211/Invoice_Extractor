@@ -1,0 +1,49 @@
+[
+  {
+    "name": "Lifecare Pharma Private Limited",
+    "aliases": ["LIFECARE PHARMA PRIVATE LIMITED", "LIFECARE PHARMA", "LIFECARE PHARMA PVT"],
+    "gstin": "33AAECL0444N1ZJ",
+    "keywords": ["gopalapuram","lifecare","pharma", "GOPALAPURAM"],
+    "phone_numbers": ["044-28111099/399/499/699/799"]
+  },
+
+  {
+    "name": "Vijay Pharmaceuticals",
+    "aliases": ["VIJAY PHARMACEUTICALS", "Vijay Pharmaceuticals"],
+    "gstin": "33AAEFV2611C1ZT",
+    "keywords": ["Coimbatore","641 002","COIMBATORE"],
+    "phone_numbers": ["9790311112"]
+  },
+  
+  {
+    "name": "Pl A Alamelu Agencies",
+    "aliases": ["PL.A.ALAMELU AGENCIES", "PL A ALAMELU AGENCIES", "ALAMELU AGENCIES"],
+    "gstin": "33ADWPC1645A1ZZ",
+    "keywords": ["Gandhi adigal salai","Kumbakonam","KUMBAKONAM"],
+    "phone_numbers": ["9842451174","9842412880"]
+  },
+
+  {
+    "name": "Pl A Annamalai Agencies",
+    "aliases": ["PL.A.ANNAMALAI AGENCIES", "PL A ANNAMALAI AGENCIES", "ANNAMALAI AGENCIES"],
+    "gstin": "33AACPC6230G3ZC",
+    "keywords": ["Thanjavur","613001","THANJAVUR"],
+    "phone_numbers": ["9842456162", "9842459585"]
+  },
+
+  {
+    "name": "Palaniappa Enterprises",
+    "aliases": ["PALANIAPPA ENTERPRISES", "PALANIAPPA", "ENTERPRISES"],
+    "gstin": "33AABPT8258N1Z3",
+    "keywords": ["THIRUVARUR","TIRUVARUR", "910001"],
+    "phone_numbers": ["9385848210", "04366221077", "9385440047"]
+  },
+
+  {
+    "name": "Muthu Meena Medicals",
+    "aliases": ["MUTHU MEENA MEDICALS", "MUTHU MEENA", "MEDICALS"],
+    "gstin": "33AAEFT3103B1Z0",
+    "keywords": ["South Main Street","613009", "Thanjavur"],
+    "phone_numbers": ["04362-236671", "9940340556", "9385752877"]
+  }
+]
